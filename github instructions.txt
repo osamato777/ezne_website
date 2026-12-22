@@ -1,0 +1,65 @@
+https://github.com/osamato777/ezne_test_large_files/releases/download/videos/BCH_kids_singing_10000_Reasons.mp4
+
+https://github.com/osamato777/ezne_test_large_files/releases/download/downloads/osBible.apk
+
+https://github.com/osamato777/ezne_test_large_files/releases/download/photos/australia_aboriginal_gifts.jpg
+
+
+https://github.com/osamato777/ezne_test_website/blob/main/australia.html
+
+https://github.com/osamato777/ezne_test_website/blob/main/graphics/blades.jpg
+
+
+github.com 
+ja@gm (osamato777) S2-7
+a1@mc is suspended
+a@mc doesn't recognize username/pwd
+
+https://osamato777.github.io/ezne_website/
+
+  
+NOTE:  You must click COMMIT CHANGES to save any changes
+
+
+To create a repository:
+	Click on + (top right corner) - Create new repository
+
+
+Repository:  ezne_website
+  html files
+  graphics
+  
+To add html/small files:
+	Open repository	
+	Click - Add Files - Upload files
+
+
+Repository:  ezne_website_largefiles
+  photos 
+  videos 
+  downloads (including apk and exe files)
+
+To add large files:
+	Open repository	
+	Click - Releases (bottom right)
+	Click - Draft a new release (bottom right) - add a tag (photos/videos/downloads)
+	Drag files to the 'attach binaries' box
+	Click Publish
+To add new files to an existing release
+	Open the release
+	Click the pencil (edit)
+	Drag files to the 'attach binaries' box
+	Click Publish
+  
+To publish the website
+	Settings (top right) - Pages (LHS menu) - Build and deploy - main/root - Save
+	(If Save is greyed out, change main to none, click save, then change none to main, click save)
+	
+Add domain name
+	Type www.ezne.org.au in Custom Domain - Save
+	Tick Enforce HTTPS
+
+
+
+
+https://github.com/osamato777/ezne_website/releases/download/downloads/osBible.apk
